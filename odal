@@ -1,0 +1,52 @@
+# Odal
+
+**Attribution-first CRM for lead generation businesses and marketing agencies.**
+
+[Odal](https://odal.io) connects Google Ads and Meta ad spend directly to closed pipeline revenue through native API integrations, offline conversion tracking, and full UTM attribution from first click to closed deal.
+
+## What we do
+
+- **Native Google Ads integration** with MCC support for agencies managing multiple clients
+- **Meta Marketing API integration** with real-time ad spend reconciliation
+- **Offline conversion tracking** pushing closed-won revenue back to ad platforms automatically
+- **Full UTM attribution** persisted from first click through to closed deal
+- **Multi-tenant** by design with row-level security for [agency teams](https://odal.io/agencies)
+- **Sales pipelines** with drag-and-drop deal management, custom fields, lifecycle stages, and automations
+
+## Built for
+
+[Performance marketing agencies](https://odal.io/agencies) running Google Ads and Meta campaigns for lead generation clients, and in-house teams at lead generation businesses in legal, medical, financial services, B2B SaaS, construction, and home services. Anyone tired of the gap between [HubSpot](https://hubspot.com) enterprise pricing and spreadsheet chaos.
+
+## Industry guides
+
+We publish playbooks on running performance marketing and attribution for specific lead generation verticals:
+
+- [CRM for solar panel installers](https://odal.io/blog/crm-solar-panel-installers-scale-revenue)
+- [CRM for kitchen fitters](https://odal.io/blog/crm-for-kitchen-fitters)
+- [CRM for swimming pool builders and marketing attribution](https://odal.io/blog/crm-swimming-pool-builders-marketing-attribution)
+- [CRM for driveway installers, tracking leads to revenue](https://odal.io/blog/crm-driveway-installers-track-leads-revenue)
+- [CRM for EV charger installers](https://odal.io/blog/crm-ev-charger-installers-software)
+- [CRM for civil engineering firms](https://odal.io/blog/crm-civil-engineering-firms-guide)
+- [CRM for commercial fit-out companies](https://odal.io/blog/crm-commercial-fit-out-companies)
+- [CRM for painters and decorators](https://odal.io/blog/crm-painters-decorators-marketing-attribution)
+- [CRM for extension builders](https://odal.io/blog/crm-extension-builders-transform-business)
+- [CRM for barn conversion specialists](https://odal.io/blog/crm-barn-conversion-specialists-guide)
+
+[See all guides on the Odal blog](https://odal.io/blog)
+
+## Get started
+
+- [Visit Odal](https://odal.io)
+- [See pricing](https://odal.io/pricing)
+- [For agencies](https://odal.io/agencies)
+- [For developers](https://odal.io/developers)
+- [About us](https://odal.io/about)
+- [Contact us](https://odal.io/contact)
+
+## Tech stack
+
+Built on [Next.js](https://nextjs.org), [Supabase](https://supabase.com), TypeScript, React, and [Vercel](https://vercel.com).
+
+---
+
+Made by the team behind [Odal](https://odal.io) and [The Bright Brand](https://thebrightbrand.com).
